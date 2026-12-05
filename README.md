@@ -1,4 +1,4 @@
-# Test workspace
+# Taskmaster
 
 Track test plans, IT and QA checks, fix versions and to-dos across projects. This standalone edition includes the animated interface, drag ordering, and keyboard move controls from the hosted app. It starts with an empty default project. Hosted records and sign-in are separate.
 

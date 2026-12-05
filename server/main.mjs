@@ -23,5 +23,5 @@ const server=createServer(async(req,res)=>{
     res.writeHead(200,{'Content-Type':asset.type+'; charset=utf-8','Cache-Control':'no-cache'}).end(asset.body);
   }catch(error){console.error(error);res.writeHead(500).end('Request failed')}
 });
-server.listen(Number(process.env.PORT||3000),process.env.HOST||'127.0.0.1',()=>console.log('Test workspace listening on port',server.address().port));
+server.listen(Number(process.env.PORT||3000),process.env.HOST||'127.0.0.1',()=>console.log('Taskmaster listening on port',server.address().port));
 process.on('SIGTERM',()=>server.close());
